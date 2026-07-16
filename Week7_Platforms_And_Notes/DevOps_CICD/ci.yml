@@ -1,0 +1,43 @@
+name: Java CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-java:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up JDK 17
+      uses: actions/setup-java@v3
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        cache: maven
+        
+    - name: Build with Maven
+      # Navigate to the Week4 REST project as an example to build
+      run: |
+        cd Week4_SpringREST/RESTWebServices
+        mvn -B package --file pom.xml
+        
+  build-angular:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Use Node.js 20.x
+      uses: actions/setup-node@v3
+      with:
+        node-version: '20.x'
+        
+    - name: Build Angular App
+      run: |
+        cd Week6_7_AngularWorkspace
+        npm ci
+        npm run build --if-present
+        npm test -- --watch=false --browsers=ChromeHeadless
