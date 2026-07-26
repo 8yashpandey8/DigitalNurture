@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.cognizant.dn5</groupId>
+  <artifactId>digital-nurture-root</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <modules>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms</module>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms/Exercise1_InventoryManagement</module>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms/Exercise3_SortingCustomerOrders</module>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms/Exercise4_EmployeeManagement</module>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms/Exercise5_TaskManagement</module>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms/Exercise6_LibraryManagement</module>
+    <module>Week1_EngineeringConcepts/DataStructuresAlgorithms/Exercise8_EmployeeManagement</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns/Exercise3_BuilderPattern</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns/Exercise4_ProxyPattern</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns/Exercise5_ObserverPattern</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns/Exercise6_StrategyPattern</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns/Exercise7_DecoratorPattern</module>
+    <module>Week1_EngineeringConcepts/DesignPatterns/Exercise8_CommandPattern</module>
+    <module>Week2_ProgrammingLanguages/JUnit</module>
+    <module>Week2_ProgrammingLanguages/JUnit/Exercise2_TestLifecycle</module>
+    <module>Week2_ProgrammingLanguages/JUnit/Exercise5_ParameterizedTests</module>
+    <module>Week2_ProgrammingLanguages/Mockito</module>
+    <module>Week2_ProgrammingLanguages/Mockito/Exercise3_SpyPartialMocking</module>
+    <module>Week2_ProgrammingLanguages/SLF4J</module>
+    <module>Week2_ProgrammingLanguages/SLF4J/Exercise2_StructuredLoggingMDC</module>
+    <module>Week3_SpringCore_JPA/SpringCore_Maven/Exercise1_BasicSpringApplication</module>
+    <module>Week3_SpringCore_JPA/SpringCore_Maven/Exercise2_DependencyInjection</module>
+    <module>Week3_SpringCore_JPA/SpringCore_Maven/Exercise3_BeanScopes</module>
+    <module>Week3_SpringCore_JPA/SpringCore_Maven/Exercise4_MavenProjectSetup</module>
+    <module>Week3_SpringCore_JPA/SpringCore_Maven/Exercise5_SpringProfiles</module>
+    <module>Week3_SpringCore_JPA/SpringDataJPA_Hibernate/Exercise1_SpringDataJPA_QuickExample</module>
+    <module>Week3_SpringCore_JPA/SpringDataJPA_Hibernate/Exercise3_EntityRelationships</module>
+    <module>Week4_SpringREST/JWT/Exercise6_AuthServiceJWT</module>
+    <module>Week4_SpringREST/RESTWebServices</module>
+    <module>Week4_SpringREST/SpringCore_XMLConfig/Exercise1_SpringWebProjectMaven</module>
+    <module>Week4_SpringREST/SpringCore_XMLConfig/Exercise2_LoadCountryXMLConfig</module>
+    <module>Week5_Microservices/MicroservicesWithAPIGateway/Exercise1_AccountLoanMicroservices</module>
+    <module>Week5_Microservices/MicroservicesWithAPIGateway/Exercise2_InterserviceCommunication</module>
+  </modules>
+</project>
